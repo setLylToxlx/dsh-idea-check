@@ -1,0 +1,41 @@
+{
+  "name": "dsh-idea-check",
+  "version": "0.1.0",
+  "description": "别重复造轮子 · Check DSH ideas against two plugin catalogs and upstream READMEs before building.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/setLylToxlx/dsh-idea-check.git"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "skill",
+    "product-discovery",
+    "风向标"
+  ],
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "files": [
+    "index.mjs",
+    "cordis.patch.yml",
+    "SKILL.md",
+    "scripts/*.mjs",
+    "assets/icon-180.png",
+    "assets/web.png"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "icon": "assets/icon-180.png"
+}
